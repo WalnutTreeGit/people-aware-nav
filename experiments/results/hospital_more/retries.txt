@@ -1,0 +1,3 @@
+adaptive 20: no result (try 1)
+uniform 21: no result (try 1)
+adaptive 24: no result (try 1)

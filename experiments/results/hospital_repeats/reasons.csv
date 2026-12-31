@@ -1,0 +1,9 @@
+run,people_head_start_s,why_repeated
+uniform_1,0.0,4 late
+none_7,2.0,standby
+uniform_7,2.0,standby
+adaptive_7,2.0,standby
+none_8,48.0,"6 late, standby"
+uniform_8,48.0,"1 late, standby"
+adaptive_13,10.0,1 late
+uniform_26,46.0,"6 late, standby"

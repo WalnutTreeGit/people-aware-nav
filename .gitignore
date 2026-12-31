@@ -1,0 +1,6 @@
+build/
+install/
+log/
+.home/
+__pycache__/
+*.log

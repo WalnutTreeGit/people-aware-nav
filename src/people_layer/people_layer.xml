@@ -1,0 +1,5 @@
+<library path="people_layer">
+  <class type="people_layer::PeopleLayer" base_class_type="nav2_costmap_2d::Layer">
+    <description>Marks a no-go disc around each person</description>
+  </class>
+</library>
